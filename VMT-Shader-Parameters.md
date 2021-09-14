@@ -37,7 +37,7 @@ Special cases
 | **texture** | Texture path or internal texture name. Includes file system search in auto completion | `nature/grass_01` `_rt_WaterReflection` |
 
 ### Description
-A short 1-3 sentence description of the property. Only keep the most important info here and refrain from using line breaks. Supports markdown formatting.
+A short 1-3 sentence description of the property. Only keep the most important info here and refrain from using many line breaks. Supports markdown formatting.
 
 ### Default completion
 Optional. If present, the value will be automatically inserted. Use this for boolean parameters like `$translucent`, where one will almost certainly expect a 1.
